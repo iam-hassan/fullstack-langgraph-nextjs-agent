@@ -1,3 +1,8 @@
+<!-- curated-import -->
+> **Curated import:** Originally created by [@agentailor](https://github.com/agentailor) in [agentailor/fullstack-langgraph-nextjs-agent](https://github.com/agentailor/fullstack-langgraph-nextjs-agent). Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 # LangGraph.js AI Agent Template
 
 A Next.js template for building AI agents with LangGraph.js: tools from MCP servers, human approval
